@@ -1,0 +1,27 @@
+city,tier,platform,portal_url,dataset_endpoint,dataset_id_or_path,export_format,fiscal_years_available,notes,last_verified
+Attleboro,2,cthru_fallback,https://cthruspending.mass.gov/,,,,All Years,"No city-level open checkbook located; use CTHRU vendor=CITY OF ATTLEBORO",2026-04-18
+Barnstable,2,cthru_fallback,https://cthruspending.mass.gov/,,,,All Years,"Town-level open checkbook not located; Barnstable County has separate Open Finance",2026-04-18
+Brockton,1,cleargov,https://brockton.ma.us/city-departments/auditing/,https://www.cleargov.com/massachusetts/plymouth/city/brockton,city/brockton,web,Unknown,"City auditing page links to Brockton Open Checkbook (ClearGov)",2026-04-18
+Chelsea,1,socrata_open_finance,https://chelseama.finance.socrata.com/,,,api/json,city fiscal years,"Open Finance with checkbook/payroll dashboards on Socrata host",2026-04-18
+Chicopee,1,opencheck_net,https://chicopee.opencheck.net/,,,csv/tab/xlsx,current and historical fiscal years,"Official city Open Checkbook page links to OpenCheck",2026-04-18
+Everett,2,cthru_fallback,https://cthruspending.mass.gov/,,,,All Years,"No city-level open checkbook located; use CTHRU vendor=CITY OF EVERETT",2026-04-18
+Fall River,2,cthru_fallback,https://cthruspending.mass.gov/,,,,All Years,"City uses OpenGov for procurement, not checkbook transactions",2026-04-18
+Fitchburg,2,cthru_fallback,https://cthruspending.mass.gov/,,,,All Years,"No city-level open checkbook located; regional MART open checkbook is separate entity",2026-04-18
+Haverhill,2,cthru_fallback,https://cthruspending.mass.gov/,,,,All Years,"No city-level open checkbook located on city site",2026-04-18
+Holyoke,2,cthru_fallback,https://cthruspending.mass.gov/,,,,All Years,"No city-level open checkbook located; salary pages only",2026-04-18
+Lawrence,2,cthru_fallback,https://cthruspending.mass.gov/,,,,All Years,"No city-level open checkbook located; procurement pages only",2026-04-18
+Leominster,1,opencheck_net,http://leominster.opencheck.net/,,,csv/tab/xlsx,current and historical fiscal years,"Official city Open Checkbook page links to OpenCheck",2026-04-18
+Lowell,1,cleargov,https://www.lowellma.gov/,https://www.cleargov.com/massachusetts/middlesex/city/lowell,city/lowell,web,Unknown,"City homepage includes ClearGov embed/reference",2026-04-18
+Lynn,2,cthru_fallback,https://cthruspending.mass.gov/,,,,All Years,"No city-level open checkbook located on city site",2026-04-18
+Malden,1,cleargov,https://www.cityofmalden.org/306/Transparency,https://cleargov.com/massachusetts/middlesex/city/malden,city/malden,web,Unknown,"Transparency page links to ClearGov transparency center",2026-04-18
+Methuen,1,socrata_open_finance,https://cityofmethuen-ma-of.finance.socrata.com/,,,api/json,city fiscal years,"City transparency page links to Socrata financial dashboard",2026-04-18
+New Bedford,1,custom_opencheckbook,https://www.newbedford-ma.gov/auditors-office/opencheckbook/,,,unknown,Unknown,"Official auditor page for OpenCheckbook; backend engine to be fingerprinted",2026-04-18
+Peabody,2,cthru_fallback,https://cthruspending.mass.gov/,,,,All Years,"City has finance docs and OpenGov service portal, no public checkbook dataset found",2026-04-18
+Pittsfield,2,cthru_fallback,https://cthruspending.mass.gov/,,,,All Years,"No city-level open checkbook located; finance reports only",2026-04-18
+Quincy,2,cthru_fallback,https://cthruspending.mass.gov/,,,,All Years,"No city-level open checkbook located; prior data.quincyma.gov appears offline",2026-04-18
+Revere,1,archival_data_gov,https://catalog.data.gov/dataset/open-checkbook-fy2021-dataset-02dd0,,,,FY2021 only,"Historical/archival open checkbook dataset reference; current city-level portal not found",2026-04-18
+Salem,2,cthru_fallback,https://cthruspending.mass.gov/,,,,All Years,"No city-level open checkbook located; budget docs available",2026-04-18
+Springfield,1,html_checkbook,https://www.springfield-ma.gov/finance/checkbook,https://www.springfield-ma.gov/finance/checkbook-payroll,/finance/checkbook and /finance/checkbook-payroll,html table,current fiscal year and current calendar year,"Official OTPS and payroll checkbook pages",2026-04-18
+Taunton,2,cthru_fallback,https://cthruspending.mass.gov/,,,,All Years,"No city-level open checkbook located; payment/procurement portals only",2026-04-18
+Westfield,2,cthru_fallback,https://cthruspending.mass.gov/,,,,All Years,"No city-level open checkbook located; payment pages only",2026-04-18
+Worcester,1,arcgis_hub,https://opendata.worcesterma.gov/search?q=open%20checkbook,https://opendata.worcesterma.gov/datasets/open-checkbook-fy26/about,open-checkbook-fy26,csv/json via ArcGIS Hub,per fiscal year,"Informing Worcester portal publishes open checkbook datasets by FY",2026-04-18

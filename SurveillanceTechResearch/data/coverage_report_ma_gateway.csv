@@ -1,0 +1,26 @@
+place_name,state_abbr,population,has_socrata_portal,socrata_domain,has_ckan_portal,ckan_url,has_discovered_contract_dataset,dataset_ids,surveillance_rows_found,coverage_tier,is_ma_gateway_city,computed_ma_gateway_qualifies,known_open_checkbook_url
+Worcester,MA,205501,True,data.worcesterma.gov,False,,True,ma_gateway_city_checkbook,250,partial,True,True,https://www.worcesterma.gov/
+Springfield,MA,154751,True,data.springfield-ma.gov,False,,False,,0,partial,True,True,https://www.springfield-ma.gov/
+Lowell,MA,114799,True,data.lowellma.gov,False,,False,,0,partial,True,True,https://www.lowellma.gov/
+Brockton,MA,105080,False,,False,,False,,0,gap,True,True,
+Quincy,MA,101361,True,data.quincyma.gov,False,,False,,0,partial,True,False,https://www.quincyma.gov/
+Lynn,MA,100905,False,,False,,False,,0,gap,True,True,
+New Bedford,MA,100731,False,,False,,False,,0,gap,True,True,
+Fall River,MA,93764,False,,False,,False,,0,gap,True,True,
+Lawrence,MA,88297,False,,False,,False,,0,gap,True,True,
+Haverhill,MA,67387,False,,False,,False,,0,gap,True,True,
+Malden,MA,65509,False,,False,,False,,0,gap,True,True,
+Revere,MA,59933,False,,False,,False,,0,gap,True,True,
+Taunton,MA,59719,False,,False,,False,,0,gap,True,True,
+Chicopee,MA,55213,False,,False,,False,,0,gap,True,True,
+Peabody,MA,54180,False,,False,,False,,0,gap,True,True,
+Everett,MA,49236,False,,False,,False,,0,gap,True,True,
+Barnstable Town,MA,49232,False,,False,,False,,0,gap,True,True,
+Attleboro,MA,46499,False,,False,,False,,0,gap,True,True,
+Salem,MA,44241,False,,False,,False,,0,gap,True,False,
+Leominster,MA,43697,False,,False,,False,,0,gap,True,True,
+Pittsfield,MA,43559,False,,False,,False,,0,gap,True,True,
+Fitchburg,MA,41633,False,,False,,False,,0,gap,True,True,
+Westfield,MA,40673,False,,False,,False,,0,gap,True,True,
+Chelsea,MA,39460,False,,False,,False,,0,gap,True,True,
+Holyoke,MA,37949,False,,False,,False,,0,gap,True,True,

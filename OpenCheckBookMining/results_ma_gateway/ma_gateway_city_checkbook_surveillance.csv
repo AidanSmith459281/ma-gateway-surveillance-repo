@@ -1,1 +1,10 @@
 vendor_name,city,contract_id,description,amount,start_date,end_date,industry_code,agency,source_type,source_dataset_id,classification,surveillance_category,signals_matched,agency_block_reason
+"Cellebrite Usa, Corp.",worcester,853b09e9e2f24abe9de7b38fe936ae3c:4439404,,,,,,,ma_gateway_arcgis_hub,853b09e9e2f24abe9de7b38fe936ae3c,surveillance,general_surveillance,cellebrite,
+Lexisnexis Risk Data Management Inc,worcester,853b09e9e2f24abe9de7b38fe936ae3c:7446025,,,,,,,ma_gateway_arcgis_hub,853b09e9e2f24abe9de7b38fe936ae3c,surveillance,data_broker_fusion,lexisnexis,
+Motorola Solutions Inc,worcester,853b09e9e2f24abe9de7b38fe936ae3c:7023444,,,,,,,ma_gateway_arcgis_hub,853b09e9e2f24abe9de7b38fe936ae3c,surveillance,general_surveillance,motorola solutions,
+"Tri-Tech Forensics, Inc. DBA National Law Enforcement Supply DBA Rescue Essentials DBA Hartwell Medical",worcester,853b09e9e2f24abe9de7b38fe936ae3c:1296514,,,,,,,ma_gateway_arcgis_hub,853b09e9e2f24abe9de7b38fe936ae3c,surveillance,policing_adjacent,law enforcement,
+Motorola Solutions Inc,worcester,853b09e9e2f24abe9de7b38fe936ae3c:7680366,,,,,,,ma_gateway_arcgis_hub,853b09e9e2f24abe9de7b38fe936ae3c,surveillance,general_surveillance,motorola solutions,
+Motorola Solutions Inc,worcester,853b09e9e2f24abe9de7b38fe936ae3c:3127526,,,,,,,ma_gateway_arcgis_hub,853b09e9e2f24abe9de7b38fe936ae3c,surveillance,general_surveillance,motorola solutions,
+"Tri-Tech Forensics, Inc. DBA National Law Enforcement Supply DBA Rescue Essentials DBA Hartwell Medical",worcester,853b09e9e2f24abe9de7b38fe936ae3c:5903121,,,,,,,ma_gateway_arcgis_hub,853b09e9e2f24abe9de7b38fe936ae3c,surveillance,policing_adjacent,law enforcement,
+Lexisnexis Risk Data Management Inc,worcester,853b09e9e2f24abe9de7b38fe936ae3c:3454989,,,,,,,ma_gateway_arcgis_hub,853b09e9e2f24abe9de7b38fe936ae3c,surveillance,data_broker_fusion,lexisnexis,
+Motorola Solutions Inc,worcester,853b09e9e2f24abe9de7b38fe936ae3c:4733492,,,,,,,ma_gateway_arcgis_hub,853b09e9e2f24abe9de7b38fe936ae3c,surveillance,general_surveillance,motorola solutions,
